@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Moviehub.FertigGesehen"
+             BackgroundColor="Black"
+             Title="Fertig Gesehen">
+
+    <!-- Header und Navigationsbereich -->
+    <Grid RowDefinitions="Auto, *, Auto" Padding="10">
+        <Grid ColumnDefinitions="Auto, *, Auto" Row="0">
+            <!-- MovieHub Logo Links (größer) -->
+            <Image x:Name="Logo" Source="moviehublogo.jpg" HeightRequest="60" WidthRequest="60" VerticalOptions="Center" />
+
+            <HorizontalStackLayout Spacing="20" VerticalOptions="Center" Grid.Column="1">
+                <Button Text="Homepage" TextColor="White" FontSize="18" BackgroundColor="Transparent" BorderColor="Transparent" Padding="0" Clicked="Homepage_Clicked"/>
+                <Button Text="Momentan am Schauen" TextColor="White" FontSize="18" BackgroundColor="Transparent" BorderColor="Transparent" Padding="0" Clicked="MomentanAmSchauen_Clicked"/>
+                <Button Text="Watchplan" TextColor="White" FontSize="18" BackgroundColor="Transparent" BorderColor="Transparent" Padding="0" Clicked="Watchplan_Clicked"/>
+                <Button Text="Schon gesehen" TextColor="White" FontSize="18" BackgroundColor="Transparent" BorderColor="Transparent" Padding="0"/>
+            </HorizontalStackLayout>
+
+            <Label Text="Schon gesehen" FontSize="24" FontAttributes="Bold" TextColor="Red" VerticalOptions="Center" Grid.Column="2" />
+        </Grid>
+
+        <!-- Film Collection und Hinzufügen-Button -->
+        <VerticalStackLayout Grid.Row="1" Spacing="10">
+            <CollectionView x:Name="MoviesCollection" ItemsSource="{Binding Movies}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BackgroundColor="Gray" Padding="15" CornerRadius="10" Margin="0,5">
+                            <Grid ColumnDefinitions="*, *, *, *, Auto" RowDefinitions="Auto, Auto">
+
+                                <!-- Titel -->
+                                <Label Text="Titel" TextColor="Red" VerticalOptions="Center" HorizontalOptions="Center" FontSize="14" Grid.Row="0" Grid.Column="0" />
+                                <Entry Text="{Binding Title}" IsReadOnly="True" BackgroundColor="DarkGray" TextColor="White" HeightRequest="40" Grid.Row="1" Grid.Column="0"/>
+
+                                <!-- Kommentar -->
+                                <Label Text="Kommentar" TextColor="Red" VerticalOptions="Center" HorizontalOptions="Center" FontSize="14" Grid.Row="0" Grid.Column="1" />
+                                <Entry Text="{Binding Comment}" IsReadOnly="True" BackgroundColor="DarkGray" TextColor="White" HeightRequest="40" Grid.Row="1" Grid.Column="1"/>
+
+                                <!-- Bewertung -->
+                                <Label Text="Bewertung" TextColor="Red" VerticalOptions="Center" HorizontalOptions="Center" FontSize="14" Grid.Row="0" Grid.Column="2" />
+                                <Entry Text="{Binding Rating}" IsReadOnly="True" BackgroundColor="DarkGray" TextColor="White" HeightRequest="40" Grid.Row="1" Grid.Column="2"/>
+
+                                <!-- Anbieter -->
+                                <Label Text="Anbieter" TextColor="Red" VerticalOptions="Center" HorizontalOptions="Center" FontSize="14" Grid.Row="0" Grid.Column="3" />
+                                <Entry Text="{Binding Provider}" IsReadOnly="True" BackgroundColor="DarkGray" TextColor="White" HeightRequest="40" Grid.Row="1" Grid.Column="3"/>
+
+                                <!-- Löschen Button -->
+                                <Button Text="Löschen" BackgroundColor="Red" TextColor="White" CornerRadius="5" VerticalOptions="Center" HorizontalOptions="End" Clicked="OnDeleteMovieClicked" CommandParameter="{Binding .}" Grid.Row="0" Grid.Column="4" />
+
+                            </Grid>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <Button Text="+" BackgroundColor="Gray" TextColor="White" CornerRadius="25" WidthRequest="50" HeightRequest="50" HorizontalOptions="Center" Clicked="OnAddMovieButtonClicked" />
+        </VerticalStackLayout>
+
+        <!-- Footer mit Toggle Switch -->
+        <Grid Row="2" Padding="10" BackgroundColor="Black" VerticalOptions="End">
+            <Label Text="Filme" TextColor="Red" VerticalOptions="Center" HorizontalOptions="Start" FontSize="16" />
+            <Switch x:Name="ToggleSwitch" IsToggled="False" ThumbColor="White" OnColor="Red" HorizontalOptions="Center" VerticalOptions="Center" />
+            <Label Text="Serien" TextColor="Red" VerticalOptions="Center" HorizontalOptions="End" FontSize="16" />
+        </Grid>
+    </Grid>
+</ContentPage>

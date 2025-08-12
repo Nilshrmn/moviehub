@@ -1,0 +1,83 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Moviehub
+build_property.ProjectDir = C:\Users\nils-\Desktop\GibbProjekt\MovieHub\Moviehub\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/AddMoviePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.AddMoviePage.xaml
+build_metadata.AdditionalFiles.TargetPath = AddMoviePage.xaml
+build_metadata.AdditionalFiles.RelativePath = AddMoviePage.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/FertigGesehen.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.FertigGesehen.xaml
+build_metadata.AdditionalFiles.TargetPath = FertigGesehen.xaml
+build_metadata.AdditionalFiles.RelativePath = FertigGesehen.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/FertigGesehenViewModel.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.FertigGesehenViewModel.xaml
+build_metadata.AdditionalFiles.TargetPath = FertigGesehenViewModel.xaml
+build_metadata.AdditionalFiles.RelativePath = FertigGesehenViewModel.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/Homepage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Homepage.xaml
+build_metadata.AdditionalFiles.TargetPath = Homepage.xaml
+build_metadata.AdditionalFiles.RelativePath = Homepage.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/MomentanAmSchauen.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MomentanAmSchauen.xaml
+build_metadata.AdditionalFiles.TargetPath = MomentanAmSchauen.xaml
+build_metadata.AdditionalFiles.RelativePath = MomentanAmSchauen.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/nils-/Desktop/GibbProjekt/MovieHub/Moviehub/Watchplan.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Watchplan.xaml
+build_metadata.AdditionalFiles.TargetPath = Watchplan.xaml
+build_metadata.AdditionalFiles.RelativePath = Watchplan.xaml

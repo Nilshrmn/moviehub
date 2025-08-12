@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Moviehub.FertigGesehenAddMoviePage"
+             BackgroundColor="Black"
+             Title="Neuen Film hinzufügen">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Entry x:Name="TitleEntry" Placeholder="Filmtitel" TextColor="White" />
+        <Entry x:Name="CommentEntry" Placeholder="Kommentar" TextColor="White" />
+        <Entry x:Name="RatingEntry" Placeholder="Bewertung (z. B. ★★★★★)" TextColor="White" />
+        <Entry x:Name="ProviderEntry" Placeholder="Anbieter (z. B. Netflix)" TextColor="White" />
+
+        <Button Text="Hinzufügen" BackgroundColor="Gray" TextColor="White" Clicked="OnAddMovieClicked" />
+        <Button Text="Abbrechen" BackgroundColor="Gray" TextColor="White" Clicked="OnCancelClicked" />
+    </VerticalStackLayout>
+</ContentPage>

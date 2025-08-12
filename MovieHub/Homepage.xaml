@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Moviehub.Homepage"
+             BackgroundColor="Black"
+             Title="Homepage">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <Label 
+            Text="Movie Hub" 
+            FontSize="200" 
+            FontAttributes="Bold" 
+            TextColor="#E50914"
+            HorizontalOptions="Center" 
+            VerticalOptions="Start" />
+
+ 
+        <Label 
+            Text="Enjoy managing your movies and series" 
+            FontSize="18" 
+            TextColor="#E50914"
+            HorizontalOptions="Center" 
+            VerticalOptions="Start" />
+
+   
+        <Grid ColumnDefinitions="*,*,*" Margin="0,50,0,0">
+      
+            <Button
+                x:Name="Watchplan"
+                Text="Watchplan"
+                BackgroundColor="#E50914"
+                TextColor="White"
+                CornerRadius="10"
+                HeightRequest="50"
+                WidthRequest="400"
+                SemanticProperties.Hint="Navigiert zur Seite Watchplan"
+                Clicked="Watchplan_Clicked" />
+
+          
+            <Button
+                x:Name="MomentanAmSchauen"
+                Text="Momentan am Schauen"
+                BackgroundColor="#E50914"
+                TextColor="White"
+                CornerRadius="10"
+                HeightRequest="50"
+                WidthRequest="400"
+                Grid.Column="1"
+                SemanticProperties.Hint="Navigiert zur Seite Momentan am Schauen"
+                Clicked="MomentanAmSchauen_Clicked" />
+
+      
+            <Button
+                x:Name="FertigGesehen"
+                Text="Fertig gesehen"
+                BackgroundColor="#E50914"
+                TextColor="White"
+                CornerRadius="10"
+                HeightRequest="50"
+                WidthRequest="400"
+                Grid.Column="2"
+                SemanticProperties.Hint="Navigiert zur Seite Fertig gesehen"
+                Clicked="FertigGesehen_Clicked" />
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>

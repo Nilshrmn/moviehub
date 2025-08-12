@@ -1,0 +1,151 @@
+is_global = true
+build_property.TargetFramework = net8.0-windows10.0.19041.0
+build_property.TargetPlatformMinVersion = 10.0.17763.0
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 9A19103F-16F7-4668-BE54-9A1E7A4F7556
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Moviehub
+build_property.ProjectDir = C:\Users\nils-\Desktop\MovieHub\MovieHub\Moviehub\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/FertigGesehen.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.FertigGesehen.xaml
+build_metadata.AdditionalFiles.TargetPath = FertigGesehen.xaml
+build_metadata.AdditionalFiles.RelativePath = FertigGesehen.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/FertigGesehenAddMoviePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.FertigGesehenAddMoviePage.xaml
+build_metadata.AdditionalFiles.TargetPath = FertigGesehenAddMoviePage.xaml
+build_metadata.AdditionalFiles.RelativePath = FertigGesehenAddMoviePage.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/FertigGesehenViewModel.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.FertigGesehenViewModel.xaml
+build_metadata.AdditionalFiles.TargetPath = FertigGesehenViewModel.xaml
+build_metadata.AdditionalFiles.RelativePath = FertigGesehenViewModel.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/Homepage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Homepage.xaml
+build_metadata.AdditionalFiles.TargetPath = Homepage.xaml
+build_metadata.AdditionalFiles.RelativePath = Homepage.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MomentanAmSchauen.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MomentanAmSchauen.xaml
+build_metadata.AdditionalFiles.TargetPath = MomentanAmSchauen.xaml
+build_metadata.AdditionalFiles.RelativePath = MomentanAmSchauen.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/AddMoviePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.AddMoviePage.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\AddMoviePage.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\AddMoviePage.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.App.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\App.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\App.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\AppShell.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/FertigGesehen.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.FertigGesehen.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\FertigGesehen.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\FertigGesehen.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/FertigGesehenViewModel.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.FertigGesehenViewModel.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\FertigGesehenViewModel.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\FertigGesehenViewModel.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/Homepage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.Homepage.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\Homepage.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\Homepage.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\MainPage.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/MomentanAmSchauen.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.MomentanAmSchauen.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\MomentanAmSchauen.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\MomentanAmSchauen.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/obj/Debug/net8.0-windows10.0.19041.0/win10-x64/Platforms/Windows/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.obj.Debug.net8._0_windows10._0._19041._0.win10_x64.Platforms.Windows.App.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\Platforms\Windows\App.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\Platforms\Windows\App.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/Platforms/Windows/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.Platforms.Windows.App.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\Platforms\Windows\App.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\Platforms\Windows\App.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\Resources\Styles\Colors.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\Resources\Styles\Styles.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/MovieHub/Watchplan.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.MovieHub.Watchplan.xaml
+build_metadata.AdditionalFiles.TargetPath = MovieHub\Watchplan.xaml
+build_metadata.AdditionalFiles.RelativePath = MovieHub\Watchplan.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/nils-/Desktop/MovieHub/MovieHub/Moviehub/Watchplan.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Moviehub.Watchplan.xaml
+build_metadata.AdditionalFiles.TargetPath = Watchplan.xaml
+build_metadata.AdditionalFiles.RelativePath = Watchplan.xaml
